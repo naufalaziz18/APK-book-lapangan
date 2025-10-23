@@ -1,0 +1,33 @@
+name: booklapangan
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pdf: ^3.11.0
+  path_provider: ^2.1.2
+  open_filex: ^4.3.4
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/img.png
+    - assets/b1.png
+    - assets/b2.png
+    - assets/b3.png
+    - assets/b4.png
+    - assets/b5.png
+    - assets/QR.png
